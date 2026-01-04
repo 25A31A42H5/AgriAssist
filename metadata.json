@@ -1,0 +1,9 @@
+{
+  "name": "AgriLink AI Advisor",
+  "description": "A high-tech voice-controlled AI assistant for farmers providing real-time advice on climate, soil, market prices, and agricultural news using Gemini Live and Google Grounding technologies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
